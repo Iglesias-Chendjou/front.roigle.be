@@ -1,0 +1,274 @@
+/* ============================================================
+   main.css — Variables CSS et styles globaux de Roigle
+   Média digital premium pour la diaspora camerounaise
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   VARIABLES CSS — Design System Roigle
+   ============================================================ */
+:root {
+  /* --- Couleurs logo Roigle --- */
+  --color-bleu:       #1E6EB5;
+  --color-bleu-dark:  #1557A0;
+  --color-bleu-light: #EBF3FB;
+  --color-orange:     #D3671C;
+  --color-orange-dark:#B85516;
+  --color-jaune:      #EE9D24;
+  --color-jaune-light:#FEF3DC;
+  --color-vert:       #1F9249;
+  --color-vert-light: #E8F5EE;
+  --color-rouge:      #BD3617;
+  --color-rouge-light:#FDECEA;
+  --color-dark:       #0F1923;
+
+  /* --- Couleurs UI --- */
+  --color-bg:         #FFFFFF;
+  --color-bg-grey:    #F5F5F5;
+  --color-text:       #0F1923;
+  --color-text-muted: #666666;
+  --color-border:     #E5E5E5;
+  --color-topbar:     #1E6EB5;
+
+  /* --- Couleurs catégories --- */
+  --color-cat-actualite:  #BD3617;
+  --color-cat-sport:      #1F9249;
+  --color-cat-economie:   #EE9D24;
+  --color-cat-diaspora:   #1E6EB5;
+  --color-cat-culture:    #7B68EE;
+  --color-cat-sante:      #10B981;
+  --color-cat-tech:       #D3671C;
+  --color-cat-monde:      #1557A0;
+
+  /* --- Typographie --- */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-h1:      2.5rem;
+  --font-size-h2:      1.75rem;
+  --font-size-card:    1.125rem;
+  --font-size-body:    1rem;
+  --font-size-meta:    0.875rem;
+
+  /* --- Layout --- */
+  --height-topbar: 40px;
+  --height-header: 70px;
+  --max-width:     1280px;
+
+  /* --- Ombres --- */
+  --shadow-card:       0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-header:     0 2px 8px rgba(0, 0, 0, 0.06);
+
+  /* --- Transitions --- */
+  --transition-fast:   150ms ease;
+  --transition-normal: 250ms ease;
+}
+
+/* ============================================================
+   DARK MODE — Variables sombres
+   ============================================================ */
+.dark {
+  --color-bg:         #0A1018;
+  --color-bg-grey:    #0F1923;
+  --color-text:       #E5E5E5;
+  --color-text-muted: #999999;
+  --color-border:     #1E2D3D;
+  --color-topbar:     #143A5C;
+
+  --shadow-card:       0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --shadow-header:     0 2px 8px rgba(0, 0, 0, 0.25);
+
+  color-scheme: dark;
+}
+
+/* ============================================================
+   BASE — Reset et styles fondamentaux
+   ============================================================ */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: var(--font-family);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+
+  /* Décalage pour le header sticky */
+  main {
+    padding-top: calc(var(--height-topbar) + var(--height-header));
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--color-bleu);
+  }
+
+  /* ── Mobile : font-size min 16px pour éviter le zoom auto iOS ── */
+  input, select, textarea {
+    font-size: max(16px, 1rem);
+  }
+
+  /* ── Safe area iOS (notch / Dynamic Island / barre navigation) ── */
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* ============================================================
+   COMPOSANTS — Classes utilitaires réutilisables
+   ============================================================ */
+@layer components {
+
+  /* Conteneur centré principal */
+  .container-roigle {
+    @apply max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8;
+  }
+
+  /* --- Cards articles --- */
+  .card-article {
+    @apply bg-white rounded-lg overflow-hidden transition-shadow duration-250;
+    box-shadow: var(--shadow-card);
+  }
+
+  .card-article:hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .card-article:hover .card-article__titre {
+    color: var(--color-bleu);
+  }
+
+  .card-article__image {
+    @apply w-full aspect-video object-cover;
+  }
+
+  .card-article__body {
+    @apply p-4;
+  }
+
+  .card-article__titre {
+    @apply font-semibold leading-snug transition-colors duration-150;
+    font-size: var(--font-size-card);
+  }
+
+  .card-article__meta {
+    @apply text-gray-500 mt-2;
+    font-size: var(--font-size-meta);
+  }
+
+  /* --- Badges catégories --- */
+  .badge-categorie {
+    @apply inline-block px-2 py-0.5 rounded text-xs font-semibold uppercase tracking-wide text-white mb-2;
+  }
+
+  .badge-actualite  { background-color: var(--color-cat-actualite); }
+  .badge-sport      { background-color: var(--color-cat-sport); }
+  .badge-economie   { background-color: var(--color-cat-economie); color: var(--color-text); }
+  .badge-diaspora   { background-color: var(--color-cat-diaspora); }
+  .badge-culture    { background-color: var(--color-cat-culture); }
+  .badge-sante      { background-color: var(--color-cat-sante); }
+  .badge-tech       { background-color: var(--color-cat-tech); }
+  .badge-monde      { background-color: var(--color-cat-monde); }
+
+  /* --- Titres de sections --- */
+  .section-titre {
+    @apply font-bold border-l-4 pl-3 mb-6;
+    font-size: var(--font-size-h2);
+    border-color: var(--color-bleu);
+    color: var(--color-text);
+  }
+
+  /* --- Boutons --- */
+  .btn-primaire {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-md font-semibold transition-colors duration-150;
+    background-color: var(--color-bleu);
+    color: #ffffff;
+  }
+
+  .btn-primaire:hover {
+    background-color: var(--color-bleu-dark);
+    color: #ffffff;
+  }
+
+  .btn-secondaire {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-md font-semibold border-2 transition-colors duration-150;
+    border-color: var(--color-bleu);
+    color: var(--color-bleu);
+  }
+
+  .btn-secondaire:hover {
+    background-color: var(--color-bleu);
+    color: #ffffff;
+  }
+
+  /* --- Breaking News Ticker --- */
+  .breaking-ticker {
+    @apply overflow-hidden whitespace-nowrap;
+  }
+
+  .breaking-ticker__content {
+    @apply inline-block;
+    animation: ticker-scroll 30s linear infinite;
+  }
+
+  /* --- Grilles d'articles --- */
+  .grille-articles {
+    @apply grid gap-6;
+    @apply grid-cols-1 sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  /* --- AdSense placeholders --- */
+  .ad-banner {
+    @apply bg-gray-100 border border-dashed border-gray-300 flex items-center justify-center text-gray-400 text-sm;
+  }
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@layer utilities {
+  @keyframes ticker-scroll {
+    0%   { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.3s ease forwards;
+  }
+
+  /* Sticky header offset */
+  .sticky-offset {
+    top: calc(var(--height-topbar) + var(--height-header));
+  }
+}

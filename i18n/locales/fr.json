@@ -1,0 +1,367 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "business": "Business",
+    "investir": "Investir",
+    "diaspora": "Diaspora",
+    "visa": "Visa",
+    "emploi": "Emploi"
+  },
+  "topbar": {
+    "newsletter": "Newsletter",
+    "contact": "Nous contacter"
+  },
+  "categories": {
+    "transfertArgent": "💸 Transfert & Argent",
+    "investirCameroun": "🏠 Investir au Cameroun",
+    "visaImmigration": "🛂 Visa & Immigration",
+    "emploiCarriere": "💼 Emploi & Carrière",
+    "actuDiaspora": "📰 Actu Diaspora"
+  },
+  "menu": {
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "newsletter": "Newsletter",
+    "search": "Rechercher",
+    "tagline": "Le média de la diaspora camerounaise"
+  },
+  "megamenu": {
+    "cameroun": {
+      "title": "Cameroun",
+      "politique": "Politique",
+      "societe": "Société",
+      "regions": "Régions",
+      "justice": "Justice",
+      "education": "Éducation",
+      "environnement": "Environnement",
+      "all": "Toute l'actu Cameroun →"
+    },
+    "monde": {
+      "title": "Monde",
+      "afrique": "Afrique",
+      "europe": "Europe",
+      "ameriques": "Amériques",
+      "asie": "Asie",
+      "moyenOrient": "Moyen-Orient",
+      "international": "International",
+      "all": "Toute l'actu Monde →"
+    },
+    "sport": {
+      "title": "Sport",
+      "football": "Football",
+      "lions": "Lions Indomptables",
+      "can": "CAN",
+      "basketball": "Basketball",
+      "tennis": "Tennis",
+      "athletisme": "Athlétisme",
+      "rugby": "Rugby",
+      "cyclisme": "Cyclisme",
+      "feminins": "Sports féminins",
+      "all": "Tout le sport →"
+    },
+    "economie": {
+      "title": "Économie",
+      "entreprises": "Entreprises",
+      "marches": "Marchés",
+      "banques": "Banques",
+      "immobilier": "Immobilier",
+      "mobileMoney": "Mobile Money",
+      "emploi": "Emploi",
+      "agriculture": "Agriculture",
+      "energie": "Énergie",
+      "cemac": "CEMAC",
+      "all": "Toute l'économie →"
+    },
+    "culture": {
+      "title": "Culture & People",
+      "musique": "Musique",
+      "cinema": "Cinéma",
+      "television": "Télévision",
+      "people": "People",
+      "mode": "Mode & Beauté",
+      "livres": "Livres",
+      "humour": "Humour",
+      "art": "Art",
+      "gastronomie": "Gastronomie",
+      "all": "Toute la culture →"
+    },
+    "tech": {
+      "title": "Tech",
+      "startups": "Startups",
+      "innovation": "Innovation",
+      "telecom": "Télécom",
+      "ia": "Intelligence artificielle",
+      "gaming": "Gaming",
+      "reseaux": "Réseaux sociaux",
+      "all": "Toute la tech →"
+    },
+    "sante": {
+      "title": "Santé",
+      "bienEtre": "Bien-être",
+      "medecine": "Médecine",
+      "nutrition": "Nutrition",
+      "psycho": "Psychologie",
+      "famille": "Famille",
+      "prevention": "Prévention",
+      "all": "Toute la santé →"
+    }
+  },
+  "quicknav": {
+    "enDirect": "EN DIRECT",
+    "aLaUne": "À LA UNE",
+    "cameroun": "CAMEROUN",
+    "monde": "MONDE",
+    "sport": "SPORT",
+    "eco": "ÉCO",
+    "culture": "CULTURE",
+    "tech": "TECH",
+    "sante": "SANTÉ",
+    "all": "TOUT"
+  },
+  "live": {
+    "seoTitle": "En direct — Roigle",
+    "seoDescription": "Suivez l'actualité camerounaise et de la diaspora en direct sur Roigle.",
+    "badge": "EN DIRECT",
+    "title": "En direct",
+    "subtitle": "L'actualité camerounaise et de la diaspora en temps réel",
+    "comingSoon": "Livestream bientôt disponible",
+    "comingSoonSub": "Nos émissions en direct seront retransmises ici. Restez connectés !",
+    "latestNews": "Dernières infos",
+    "justNow": "À l'instant",
+    "minutesAgo": "Il y a {n} min",
+    "hoursAgo": "Il y a {n}h",
+    "noNews": "Aucune actualité en ce moment.",
+    "followUs": "Suivez Roigle"
+  },
+  "videos": {
+    "seoTitle": "Vidéos — Roigle",
+    "seoDescription": "Retrouvez toutes les vidéos Roigle : actualités, sport, culture et économie du Cameroun.",
+    "title": "Vidéos",
+    "subtitle": "Retrouvez toutes nos vidéos : reportages, interviews et analyses",
+    "filterAll": "Tous",
+    "filterActu": "Actualité",
+    "filterSport": "Sport",
+    "filterCulture": "Culture",
+    "filterEco": "Économie",
+    "filterTech": "Tech",
+    "noVideos": "Aucune vidéo dans cette rubrique."
+  },
+  "podcasts": {
+    "seoTitle": "Podcasts — Roigle",
+    "seoDescription": "Écoutez les podcasts Roigle : diaspora, économie camerounaise et culture.",
+    "title": "Podcasts",
+    "subtitle": "Écoutez nos podcasts où que vous soyez",
+    "episodes": "épisodes",
+    "latestEpisode": "Dernier épisode",
+    "listen": "Écouter",
+    "comingSoon": "Bientôt disponible"
+  },
+  "programmes": {
+    "seoTitle": "Programmes & Émissions — Roigle",
+    "seoDescription": "Découvrez les émissions régulières de Roigle : journal, sport, économie, culture et diaspora.",
+    "title": "Programmes & Émissions",
+    "subtitle": "Nos émissions régulières pour vous informer et vous inspirer",
+    "presentedBy": "Présenté par"
+  },
+  "about": {
+    "seoTitle": "À propos — Roigle",
+    "seoDescription": "Découvrez Roigle, le média premium de la diaspora camerounaise en Europe. Notre mission, notre équipe et nos bureaux.",
+    "title": "À propos de Roigle",
+    "subtitle": "Le média premium de la diaspora camerounaise en Europe",
+    "missionTitle": "Notre mission",
+    "missionText1": "Roigle est né d'un constat simple : la diaspora camerounaise en Europe manque d'un média professionnel, fiable et moderne qui parle de ses préoccupations quotidiennes — transfert d'argent, investissement au pays, visa, emploi et actualités communautaires.",
+    "missionText2": "Notre mission est de devenir la référence informationnelle pour les 3 millions de Camerounais vivant en Europe, en leur offrant un contenu de qualité, bilingue (français/anglais), accessible sur tous les supports.",
+    "teamTitle": "Notre équipe",
+    "officesTitle": "Nos bureaux",
+    "hq": "Siège social",
+    "bureau": "Bureau",
+    "stats": {
+      "founded": "Année de création",
+      "languages": "Langues (FR/EN)",
+      "countries": "Pays couverts",
+      "publication": "Publication"
+    }
+  },
+  "contact": {
+    "seoTitle": "Contact — Roigle",
+    "seoDescription": "Contactez la rédaction de Roigle pour toute question, partenariat ou publicité.",
+    "title": "Contactez-nous",
+    "subtitle": "Une question, un partenariat, une suggestion ? Écrivez-nous.",
+    "selectSubject": "— Choisir un sujet —",
+    "subjects": {
+      "presse": "Presse / Rédaction",
+      "publicite": "Publicité",
+      "partenariat": "Partenariat",
+      "erreur": "Signaler une erreur",
+      "autre": "Autre"
+    },
+    "form": {
+      "name": "Nom complet",
+      "namePlaceholder": "Votre nom",
+      "email": "Email",
+      "emailPlaceholder": "votre{'@'}email.com",
+      "subject": "Sujet",
+      "message": "Message",
+      "messagePlaceholder": "Écrivez votre message ici…",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours…"
+    },
+    "successTitle": "Message envoyé !",
+    "successText": "Merci pour votre message. Notre équipe vous répondra dans les plus brefs délais.",
+    "emailTitle": "Email général",
+    "socialTitle": "Réseaux sociaux",
+    "pressTitle": "Presse",
+    "pressText": "Pour les demandes presse et interviews :",
+    "adsTitle": "Publicité",
+    "adsText": "Pour les opportunités publicitaires :"
+  },
+  "breaking": {
+    "news1": "Le gouvernement camerounais annonce un plan d'investissement de 500 milliards FCFA pour l'immobilier diaspora",
+    "news2": "Wave réduit ses frais de transfert vers le Cameroun : 0% de commission jusqu'au 31 mars",
+    "news3": "Nouvelle procédure visa Schengen : les ressortissants camerounais peuvent désormais postuler en ligne",
+    "news4": "Orange Money lance un nouveau service de transfert international depuis la France et la Belgique",
+    "news5": "Forum diaspora-investisseurs à Douala : 200 projets financés par la diaspora en 2025"
+  },
+  "tabs": {
+    "featured": "À la une",
+    "mostRead": "Les plus lus",
+    "videos": "Vidéos",
+    "recent": "Récents"
+  },
+  "livescore": {
+    "title": "Lions Indomptables",
+    "noMatch": "Aucun match récent"
+  },
+  "exchange": {
+    "title": "Taux de change XAF",
+    "fixed": "Fixe",
+    "source": "Source : ExchangeRate API · Taux BEAC"
+  },
+  "trending": {
+    "label": "Tendances"
+  },
+  "sidebar": {
+    "mostRead": "Les plus lus",
+    "newsletter": "Newsletter",
+    "newsletterText": "Recevez chaque matin l'essentiel de l'actualité camerounaise.",
+    "emailPlaceholder": "votre{'@'}email.com",
+    "subscribe": "S'inscrire",
+    "subscribed": "Inscrit !",
+    "followUs": "Suivez-nous"
+  },
+  "ui": {
+    "fallbackNotice": "Cet article n'est pas encore disponible dans votre langue. Il est affiché en {locale}.",
+    "autoTranslated": "Cet article a été traduit automatiquement.",
+    "translating": "Traduction en cours…"
+  },
+  "article": {
+    "toc": "Sommaire",
+    "views": "vues",
+    "share": "Partager",
+    "copied": "Copié !",
+    "copyLink": "Copier le lien",
+    "readAlso": "À lire aussi",
+    "seeAll": "Voir tout"
+  },
+  "search": {
+    "placeholder": "Rechercher un article…",
+    "submit": "Rechercher",
+    "close": "Fermer la recherche",
+    "searching": "Recherche en cours…",
+    "noResults": "Aucun résultat pour",
+    "seeAll": "Voir tous les résultats pour",
+    "pageTitle": "Rechercher sur Roigle",
+    "allCategories": "Toutes les rubriques",
+    "sortRelevance": "Pertinence",
+    "sortRecent": "Plus récents",
+    "sortOldest": "Plus anciens",
+    "resultsFor": "résultats pour",
+    "trySuggestion": "Essayez avec d'autres mots-clés",
+    "whatLooking": "Que cherchez-vous ?",
+    "exploreCategories": "Explorez nos rubriques",
+    "seoDesc": "Résultats de recherche sur Roigle pour",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
+  "category": {
+    "allArticles": "Tous les articles",
+    "noArticles": "Aucun article dans cette catégorie pour le moment.",
+    "backHome": "Retour à l'accueil",
+    "updatedWeekly": "Mis à jour chaque semaine",
+    "loadMore": "Charger plus d'articles",
+    "loading": "Chargement…"
+  },
+  "error": {
+    "title": "Page introuvable",
+    "description": "Oups ! La page que vous cherchez n'existe pas ou a été déplacée. Essayez de retourner à l'accueil ou d'utiliser la recherche.",
+    "backHome": "Retour à l'accueil",
+    "search": "Rechercher",
+    "suggested": "Articles suggérés"
+  },
+  "notifications": {
+    "bannerText": "Recevez les dernières actualités camerounaises en temps réel !",
+    "activate": "Activer"
+  },
+  "photos": {
+    "seoTitle": "Photos — Roigle",
+    "seoDescription": "Galerie photo Roigle : les images de l'actualité camerounaise et de la diaspora.",
+    "title": "Galerie Photos",
+    "subtitle": "Les plus belles images de l'actualité camerounaise",
+    "filterAll": "Toutes",
+    "filterDiaspora": "Diaspora",
+    "filterInvestir": "Investir",
+    "filterTransfert": "Transfert"
+  },
+  "footer": {
+    "tagline": "Le média business de la diaspora camerounaise",
+    "description": "Roigle accompagne la diaspora camerounaise en Europe dans ses projets d'investissement, de transfert d'argent et d'immigration.",
+    "categories": "Rubriques",
+    "servicesTitle": "Services",
+    "liveLabel": "En direct",
+    "videosLabel": "Vidéos",
+    "podcastsLabel": "Podcasts",
+    "photosLabel": "Photos",
+    "newslettersLabel": "Newsletters",
+    "aboutLabel": "À propos",
+    "programmesLabel": "Programmes",
+    "contactLabel": "Contact",
+    "followUs": "Suivez-nous",
+    "newsletterTitle": "Newsletter",
+    "newsletterText": "Recevez chaque semaine les meilleures opportunités pour la diaspora camerounaise.",
+    "emailPlaceholder": "votre{'@'}email.com",
+    "subscribe": "S'inscrire",
+    "subscribed": "Inscrit !",
+    "noSpam": "Pas de spam. Désinscription en 1 clic.",
+    "copyright": "© {year} Roigle. Tous droits réservés.",
+    "mentions": "Mentions légales",
+    "privacy": "Confidentialité",
+    "cookies": "Cookies",
+    "contact": "Contact",
+    "madeWith": "Fait avec ❤️ à Bruxelles pour la diaspora camerounaise"
+  },
+  "newsletters": {
+    "seoTitle": "Newsletters — Roigle",
+    "seoDescription": "Inscrivez-vous aux newsletters Roigle : actualité quotidienne, sport du weekend et diaspora.",
+    "title": "Nos Newsletters",
+    "subtitle": "Recevez l'essentiel directement dans votre boîte mail",
+    "emailPlaceholder": "votre{'@'}email.com",
+    "subscribe": "S'inscrire",
+    "subscribed": "Inscription confirmée !",
+    "rgpd": "En vous inscrivant, vous acceptez de recevoir nos emails. Vous pouvez vous désinscrire à tout moment en un clic. Vos données sont protégées conformément au RGPD.",
+    "daily": {
+      "name": "La Quotidienne",
+      "description": "Chaque matin à 7h, recevez l'essentiel de l'actualité camerounaise et de la diaspora. Les infos qui comptent, résumées en 5 minutes de lecture.",
+      "frequency": "Chaque matin"
+    },
+    "sport": {
+      "name": "Le Sport du Weekend",
+      "description": "Tous les résultats, analyses et temps forts du sport camerounais. Football, Lions Indomptables, CAN et toutes les compétitions.",
+      "frequency": "Chaque dimanche"
+    },
+    "diaspora": {
+      "name": "Diaspora",
+      "description": "L'actualité qui concerne directement les Camerounais en Europe : visa, emploi, transferts, événements communautaires et portraits inspirants.",
+      "frequency": "Chaque mercredi"
+    }
+  }
+}

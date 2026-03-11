@@ -1,0 +1,367 @@
+{
+  "nav": {
+    "home": "Home",
+    "business": "Business",
+    "investir": "Invest",
+    "diaspora": "Diaspora",
+    "visa": "Visa",
+    "emploi": "Jobs"
+  },
+  "topbar": {
+    "newsletter": "Newsletter",
+    "contact": "Contact us"
+  },
+  "categories": {
+    "transfertArgent": "💸 Money Transfers",
+    "investirCameroun": "🏠 Invest in Cameroon",
+    "visaImmigration": "🛂 Visa & Immigration",
+    "emploiCarriere": "💼 Jobs & Career",
+    "actuDiaspora": "📰 Diaspora News"
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "newsletter": "Newsletter",
+    "search": "Search",
+    "tagline": "The Cameroonian diaspora media"
+  },
+  "megamenu": {
+    "cameroun": {
+      "title": "Cameroon",
+      "politique": "Politics",
+      "societe": "Society",
+      "regions": "Regions",
+      "justice": "Justice",
+      "education": "Education",
+      "environnement": "Environment",
+      "all": "All Cameroon news →"
+    },
+    "monde": {
+      "title": "World",
+      "afrique": "Africa",
+      "europe": "Europe",
+      "ameriques": "Americas",
+      "asie": "Asia",
+      "moyenOrient": "Middle East",
+      "international": "International",
+      "all": "All world news →"
+    },
+    "sport": {
+      "title": "Sport",
+      "football": "Football",
+      "lions": "Indomitable Lions",
+      "can": "AFCON",
+      "basketball": "Basketball",
+      "tennis": "Tennis",
+      "athletisme": "Athletics",
+      "rugby": "Rugby",
+      "cyclisme": "Cycling",
+      "feminins": "Women's sports",
+      "all": "All sports →"
+    },
+    "economie": {
+      "title": "Economy",
+      "entreprises": "Companies",
+      "marches": "Markets",
+      "banques": "Banking",
+      "immobilier": "Real Estate",
+      "mobileMoney": "Mobile Money",
+      "emploi": "Jobs",
+      "agriculture": "Agriculture",
+      "energie": "Energy",
+      "cemac": "CEMAC",
+      "all": "All economy →"
+    },
+    "culture": {
+      "title": "Culture & People",
+      "musique": "Music",
+      "cinema": "Cinema",
+      "television": "Television",
+      "people": "Celebrities",
+      "mode": "Fashion & Beauty",
+      "livres": "Books",
+      "humour": "Comedy",
+      "art": "Art",
+      "gastronomie": "Food",
+      "all": "All culture →"
+    },
+    "tech": {
+      "title": "Tech",
+      "startups": "Startups",
+      "innovation": "Innovation",
+      "telecom": "Telecom",
+      "ia": "Artificial Intelligence",
+      "gaming": "Gaming",
+      "reseaux": "Social Media",
+      "all": "All tech →"
+    },
+    "sante": {
+      "title": "Health",
+      "bienEtre": "Wellness",
+      "medecine": "Medicine",
+      "nutrition": "Nutrition",
+      "psycho": "Psychology",
+      "famille": "Family",
+      "prevention": "Prevention",
+      "all": "All health →"
+    }
+  },
+  "quicknav": {
+    "enDirect": "LIVE",
+    "aLaUne": "TOP STORIES",
+    "cameroun": "CAMEROON",
+    "monde": "WORLD",
+    "sport": "SPORT",
+    "eco": "ECONOMY",
+    "culture": "CULTURE",
+    "tech": "TECH",
+    "sante": "HEALTH",
+    "all": "ALL"
+  },
+  "live": {
+    "seoTitle": "Live — Roigle",
+    "seoDescription": "Follow Cameroonian and diaspora news live on Roigle.",
+    "badge": "LIVE",
+    "title": "Live",
+    "subtitle": "Cameroonian and diaspora news in real time",
+    "comingSoon": "Livestream coming soon",
+    "comingSoonSub": "Our live shows will be broadcast here. Stay tuned!",
+    "latestNews": "Latest news",
+    "justNow": "Just now",
+    "minutesAgo": "{n} min ago",
+    "hoursAgo": "{n}h ago",
+    "noNews": "No news at the moment.",
+    "followUs": "Follow Roigle"
+  },
+  "videos": {
+    "seoTitle": "Videos — Roigle",
+    "seoDescription": "Watch all Roigle videos: news, sport, culture and economy from Cameroon.",
+    "title": "Videos",
+    "subtitle": "Watch all our videos: reports, interviews and analyses",
+    "filterAll": "All",
+    "filterActu": "News",
+    "filterSport": "Sport",
+    "filterCulture": "Culture",
+    "filterEco": "Economy",
+    "filterTech": "Tech",
+    "noVideos": "No videos in this category."
+  },
+  "podcasts": {
+    "seoTitle": "Podcasts — Roigle",
+    "seoDescription": "Listen to Roigle podcasts: diaspora, Cameroonian economy and culture.",
+    "title": "Podcasts",
+    "subtitle": "Listen to our podcasts wherever you are",
+    "episodes": "episodes",
+    "latestEpisode": "Latest episode",
+    "listen": "Listen",
+    "comingSoon": "Coming soon"
+  },
+  "programmes": {
+    "seoTitle": "Shows & Programs — Roigle",
+    "seoDescription": "Discover Roigle's regular shows: news, sport, economy, culture and diaspora.",
+    "title": "Shows & Programs",
+    "subtitle": "Our regular shows to inform and inspire you",
+    "presentedBy": "Presented by"
+  },
+  "about": {
+    "seoTitle": "About — Roigle",
+    "seoDescription": "Discover Roigle, the premium media for the Cameroonian diaspora in Europe. Our mission, team and offices.",
+    "title": "About Roigle",
+    "subtitle": "The premium media for the Cameroonian diaspora in Europe",
+    "missionTitle": "Our mission",
+    "missionText1": "Roigle was born from a simple observation: the Cameroonian diaspora in Europe lacks a professional, reliable and modern media that addresses their daily concerns — money transfers, investment back home, visas, jobs and community news.",
+    "missionText2": "Our mission is to become the go-to information source for the 3 million Cameroonians living in Europe, offering quality bilingual content (French/English) accessible on all devices.",
+    "teamTitle": "Our team",
+    "officesTitle": "Our offices",
+    "hq": "Headquarters",
+    "bureau": "Office",
+    "stats": {
+      "founded": "Year founded",
+      "languages": "Languages (FR/EN)",
+      "countries": "Countries covered",
+      "publication": "Publication"
+    }
+  },
+  "contact": {
+    "seoTitle": "Contact — Roigle",
+    "seoDescription": "Contact the Roigle editorial team for any questions, partnerships or advertising.",
+    "title": "Contact us",
+    "subtitle": "A question, partnership or suggestion? Write to us.",
+    "selectSubject": "— Select a subject —",
+    "subjects": {
+      "presse": "Press / Editorial",
+      "publicite": "Advertising",
+      "partenariat": "Partnership",
+      "erreur": "Report an error",
+      "autre": "Other"
+    },
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your{'@'}email.com",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here…",
+      "send": "Send message",
+      "sending": "Sending…"
+    },
+    "successTitle": "Message sent!",
+    "successText": "Thank you for your message. Our team will get back to you as soon as possible.",
+    "emailTitle": "General email",
+    "socialTitle": "Social media",
+    "pressTitle": "Press",
+    "pressText": "For press inquiries and interviews:",
+    "adsTitle": "Advertising",
+    "adsText": "For advertising opportunities:"
+  },
+  "breaking": {
+    "news1": "Cameroonian government announces 500 billion FCFA investment plan for diaspora real estate",
+    "news2": "Wave reduces transfer fees to Cameroon: 0% commission until March 31",
+    "news3": "New Schengen visa procedure: Cameroonian nationals can now apply online",
+    "news4": "Orange Money launches new international transfer service from France and Belgium",
+    "news5": "Diaspora-investors forum in Douala: 200 projects funded by the diaspora in 2025"
+  },
+  "tabs": {
+    "featured": "Featured",
+    "mostRead": "Most read",
+    "videos": "Videos",
+    "recent": "Recent"
+  },
+  "livescore": {
+    "title": "Indomitable Lions",
+    "noMatch": "No recent match"
+  },
+  "exchange": {
+    "title": "XAF Exchange Rates",
+    "fixed": "Fixed",
+    "source": "Source: ExchangeRate API · BEAC rate"
+  },
+  "trending": {
+    "label": "Trending"
+  },
+  "sidebar": {
+    "mostRead": "Most read",
+    "newsletter": "Newsletter",
+    "newsletterText": "Get the essential Cameroonian news every morning.",
+    "emailPlaceholder": "your{'@'}email.com",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed!",
+    "followUs": "Follow us"
+  },
+  "ui": {
+    "fallbackNotice": "This article is not yet available in your language. It is displayed in {locale}.",
+    "autoTranslated": "This article has been automatically translated.",
+    "translating": "Translating…"
+  },
+  "article": {
+    "toc": "Table of contents",
+    "views": "views",
+    "share": "Share",
+    "copied": "Copied!",
+    "copyLink": "Copy link",
+    "readAlso": "Read also",
+    "seeAll": "See all"
+  },
+  "search": {
+    "placeholder": "Search an article…",
+    "submit": "Search",
+    "close": "Close search",
+    "searching": "Searching…",
+    "noResults": "No results for",
+    "seeAll": "See all results for",
+    "pageTitle": "Search on Roigle",
+    "allCategories": "All categories",
+    "sortRelevance": "Relevance",
+    "sortRecent": "Most recent",
+    "sortOldest": "Oldest",
+    "resultsFor": "results for",
+    "trySuggestion": "Try with other keywords",
+    "whatLooking": "What are you looking for?",
+    "exploreCategories": "Explore our categories",
+    "seoDesc": "Search results on Roigle for",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "category": {
+    "allArticles": "All articles",
+    "noArticles": "No articles in this category yet.",
+    "backHome": "Back to home",
+    "updatedWeekly": "Updated every week",
+    "loadMore": "Load more articles",
+    "loading": "Loading…"
+  },
+  "error": {
+    "title": "Page not found",
+    "description": "Oops! The page you're looking for doesn't exist or has been moved. Try going back to the homepage or using the search.",
+    "backHome": "Back to home",
+    "search": "Search",
+    "suggested": "Suggested articles"
+  },
+  "notifications": {
+    "bannerText": "Get the latest Cameroonian news in real time!",
+    "activate": "Enable"
+  },
+  "photos": {
+    "seoTitle": "Photos — Roigle",
+    "seoDescription": "Roigle photo gallery: images from Cameroonian and diaspora news.",
+    "title": "Photo Gallery",
+    "subtitle": "The best images from Cameroonian news",
+    "filterAll": "All",
+    "filterDiaspora": "Diaspora",
+    "filterInvestir": "Invest",
+    "filterTransfert": "Transfers"
+  },
+  "footer": {
+    "tagline": "The business media for the Cameroonian diaspora",
+    "description": "Roigle guides the Cameroonian diaspora in Europe with investment, money transfers and immigration projects.",
+    "categories": "Categories",
+    "servicesTitle": "Services",
+    "liveLabel": "Live",
+    "videosLabel": "Videos",
+    "podcastsLabel": "Podcasts",
+    "photosLabel": "Photos",
+    "newslettersLabel": "Newsletters",
+    "aboutLabel": "About",
+    "programmesLabel": "Shows",
+    "contactLabel": "Contact",
+    "followUs": "Follow us",
+    "newsletterTitle": "Newsletter",
+    "newsletterText": "Receive the best opportunities for the Cameroonian diaspora every week.",
+    "emailPlaceholder": "your{'@'}email.com",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed!",
+    "noSpam": "No spam. Unsubscribe in 1 click.",
+    "copyright": "© {year} Roigle. All rights reserved.",
+    "mentions": "Legal notice",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "contact": "Contact",
+    "madeWith": "Made with ❤️ in Brussels for the Cameroonian diaspora"
+  },
+  "newsletters": {
+    "seoTitle": "Newsletters — Roigle",
+    "seoDescription": "Subscribe to Roigle newsletters: daily news, weekend sport and diaspora updates.",
+    "title": "Our Newsletters",
+    "subtitle": "Get the essentials delivered straight to your inbox",
+    "emailPlaceholder": "your{'@'}email.com",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscription confirmed!",
+    "rgpd": "By subscribing, you agree to receive our emails. You can unsubscribe at any time with one click. Your data is protected in accordance with GDPR.",
+    "daily": {
+      "name": "The Daily",
+      "description": "Every morning at 7am, get the essential Cameroonian and diaspora news. The news that matters, summarized in 5 minutes of reading.",
+      "frequency": "Every morning"
+    },
+    "sport": {
+      "name": "Weekend Sport",
+      "description": "All results, analyses and highlights from Cameroonian sport. Football, Indomitable Lions, AFCON and all competitions.",
+      "frequency": "Every Sunday"
+    },
+    "diaspora": {
+      "name": "Diaspora",
+      "description": "News directly relevant to Cameroonians in Europe: visas, jobs, transfers, community events and inspiring profiles.",
+      "frequency": "Every Wednesday"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# robots.txt — Roigle
+# https://roigle.com
+
+User-agent: *
+Allow: /
+
+# Bloquer les pages sans valeur SEO
+Disallow: /recherche?
+Disallow: /_nuxt/
+Disallow: /api/
+
+# Délai entre requêtes (bots respectueux)
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://roigle.com/sitemap.xml
